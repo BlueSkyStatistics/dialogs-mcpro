@@ -112,7 +112,7 @@ BSkyFormat(clogit_or, singleTableOutputHeader="Odds Ratios (OR) and 95% Confiden
 				el: new radioButton(config, {
 				label: ConditionalLogistic.t('exactlabel'),
 				no: "methodgrp",
-				style: "ml-3",
+				style: "ms-3",
 				increment: "exact",
 				value: "exact",
 				state: "checked",
@@ -123,7 +123,7 @@ BSkyFormat(clogit_or, singleTableOutputHeader="Odds Ratios (OR) and 95% Confiden
 				el: new radioButton(config, {
 				label: ConditionalLogistic.t('efronlabel'),
 				no: "methodgrp",
-				style: "ml-3",
+				style: "ms-3",
 				increment: "efron",
 				value: "efron",
 				state: "",
@@ -134,7 +134,7 @@ BSkyFormat(clogit_or, singleTableOutputHeader="Odds Ratios (OR) and 95% Confiden
 				el: new radioButton(config, {
 				label: ConditionalLogistic.t('breslowlabel'),
 				no: "methodgrp",
-				style: "ml-3",
+				style: "ms-3",
 				increment: "breslow",
 				value: "breslow",
 				state: "",

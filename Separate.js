@@ -58,7 +58,7 @@ BSkyLoadRefresh("{{dataset.name}}")
 					label: Separate.t('delimiterlabel'),
 					value: ",",
 					extraction: "TextAsIs",
-					style: "ml-5 mb-3",
+					style: "ms-5 mb-3",
 					allow_spaces: true,
 					required: true,
 					width: "w-100"

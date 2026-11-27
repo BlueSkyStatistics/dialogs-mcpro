@@ -108,7 +108,7 @@ detach(package:SparseM)
 					no: 'estimatelabel',
 					label: ForestPlot.t('estimatelabellabel'),
 					required: false,
-					style: "ml-3 mb-3",
+					style: "ms-3 mb-3",
 					allow_spaces: true,
 					extraction: "TextAsIs",
 					type: "character",
@@ -121,7 +121,7 @@ detach(package:SparseM)
                     label: ForestPlot.t('exponentiatelabel'),
                     no: "exponentiate",
                     extraction: "TextAsIs",
-                    style: "ml-3",
+                    style: "ms-3",
 					bs_type: "valuebox",
 					true_value: ", exponentiate=TRUE",
 					false_value: " "
@@ -131,7 +131,7 @@ detach(package:SparseM)
                 el: new comboBox(config, {
                     no: 'linecolor',
                     label: ForestPlot.t('linecolorlabel'),
-					style: "ml-3",
+					style: "ms-3",
 					multiple: false,
                     extraction: "NoPrefix|UseComma",
                     options: ["black", "blue", "red", "green", "purple", "cyan", "magenta"],
@@ -142,7 +142,7 @@ detach(package:SparseM)
                 el: new comboBox(config, {
                     no: 'pointshape',
                     label: ForestPlot.t('pointshapelabel'),
-					style: "ml-3",
+					style: "ms-3",
 					multiple: false,
                     extraction: "NoPrefix|UseComma",
                     options: ["square", "circle", "triangle", "diamond"],
@@ -153,7 +153,7 @@ detach(package:SparseM)
                 el: new inputSpinner(config, {
                     no: "pointsize",
                     label: ForestPlot.t('pointsizelabel'),
-					style: "ml-1",
+					style: "ms-1",
                     min: 0,
                     max: 10,
                     step: 0.5,
@@ -174,7 +174,7 @@ detach(package:SparseM)
                     label: ForestPlot.t('factorseplinelabel'),
                     no: "factorsepline",
                     extraction: "Boolean",
-                    style: "mt-3, ml-3"
+                    style: "mt-3, ms-3"
                 })
             },			
             plotbands: {
@@ -184,14 +184,14 @@ detach(package:SparseM)
 					newline: true,
 					state: "checked",
                     extraction: "Boolean",
-                    style: "ml-3"
+                    style: "ms-3"
                 })
             },
             textsize: {
                 el: new inputSpinner(config, {
                     no: "textsize",
                     label: ForestPlot.t('textsizelabel'),
-					style: "ml-1",
+					style: "ms-1",
                     min: 1,
                     max: 10,
                     step: 0.5,
@@ -203,7 +203,7 @@ detach(package:SparseM)
                 el: new inputSpinner(config, {
                     no: "estticklabelsize",
                     label: ForestPlot.t('estticklabelsizelabel'),
-					style: "ml-1",
+					style: "ms-1",
                     min: 1,
                     max: 50,
                     step: 0.5,

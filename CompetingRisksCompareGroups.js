@@ -357,7 +357,7 @@ singleeventplot
                 el: new input(config, {
                     no: 'spectimes',
                     label: CompetingRisksCompareGroups.t('spectimes'),
-					style: "ml-5 mb-5",
+					style: "ms-5 mb-5",
                     extraction: "TextAsIs",
                     allow_spaces:true,
                     type: "character",
@@ -425,7 +425,7 @@ singleeventplot
                     extraction: "NoPrefix|UseComma",
                     options: ["top", "bottom", "left", "right"],
                     default: "top",
-                    style: "ml-4"
+                    style: "ms-4"
                 })
             },
             keywidth: {
@@ -440,7 +440,7 @@ singleeventplot
                     extraction: "NoPrefix|UseComma"
                 })
             },
-            legendeventslabel: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('legendeventslabel'), h: 5, style:"mt-3 ml-4" }) },
+            legendeventslabel: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('legendeventslabel'), h: 5, style:"mt-3 ms-4" }) },
 			
             eventlegendtitle: {
                 el: new input(config, {
@@ -468,7 +468,7 @@ singleeventplot
 					wrapped:'levels(est1$event_label) <- c(%val%)'
                 })
             },
-            legendgroupslabel: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('legendgroupslabel'), h: 5, style:"mt-3 ml-4" }) },			
+            legendgroupslabel: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('legendgroupslabel'), h: 5, style:"mt-3 ms-4" }) },			
             grouplegendtitle: {
                 el: new input(config, {
                     no: 'grouplegendtitle',
@@ -498,7 +498,7 @@ singleeventplot
 				el: new inputSpinner(config,{
 				no: 'legendfontsize',
 				label: CompetingRisksCompareGroups.t('legendfontsize'),
-				style: "ml-2",
+				style: "ms-2",
 				min: 5,
 				max: 50,
 				step: 1,
@@ -510,7 +510,7 @@ singleeventplot
 				el: new inputSpinner(config,{
 				no: 'wraplabelfontsize',
 				label: CompetingRisksCompareGroups.t('wraplabelfontsize'),
-				style: "ml-2",
+				style: "ms-2",
 				min: 5,
 				max: 50,
 				step: 1,
@@ -525,7 +525,7 @@ singleeventplot
                     label: CompetingRisksCompareGroups.t('natriskchkbox'),
                     no: "natriskchkbox",
                     extraction: "Boolean",
-                    style:"ml-4"
+                    style:"ms-4"
                 })
             },
             risktableprop: {
@@ -537,14 +537,14 @@ singleeventplot
                     step: 0.05,
                     value: 0.25,
                     extraction: "NoPrefix|UseComma",
-                    style:"mt-3 ml-4"
+                    style:"mt-3 ms-4"
                 })
             },
 			risktablevaluesize: {
 				el: new inputSpinner(config,{
 				no: 'risktablevaluesize',
 				label: CompetingRisksCompareGroups.t('risktablevaluesize'),
-				style: "mt-3 ml-2",
+				style: "mt-3 ms-2",
 				min: 1,
 				max: 15,
 				step: 0.5,
@@ -556,7 +556,7 @@ singleeventplot
 				el: new inputSpinner(config,{
 				no: 'risktabletitlesize',
 				label: CompetingRisksCompareGroups.t('risktabletitlesize'),
-				style: "ml-2",
+				style: "ms-2",
 				min: 5,
 				max: 50,
 				step: 1,
@@ -568,7 +568,7 @@ singleeventplot
 				el: new inputSpinner(config,{
 				no: 'risktableaxislabelsize',
 				label: CompetingRisksCompareGroups.t('risktableaxislabelsize'),
-				style: "ml-2",
+				style: "ms-2",
 				min: 5,
 				max: 50,
 				step: 1,
@@ -580,7 +580,7 @@ singleeventplot
 				el: new inputSpinner(config,{
 				no: 'risktableticklabelsize',
 				label: CompetingRisksCompareGroups.t('risktableticklabelsize'),
-				style: "ml-2 mb-3",
+				style: "ms-2 mb-3",
 				min: 5,
 				max: 50,
 				step: 1,
@@ -594,7 +594,7 @@ singleeventplot
                     no: "risktableclean",
                     extraction: "Boolean",
                     newline: true,
-                    style:"ml-4 mb-3"
+                    style:"ms-4 mb-3"
                 })
             },            
 
@@ -608,7 +608,7 @@ singleeventplot
                     step: 0.5,
                     value: 1,
                     extraction: "NoPrefix|UseComma",
-                    style: "ml-4"
+                    style: "ms-4"
                 })
             },             
             colorpalette: {
@@ -619,17 +619,17 @@ singleeventplot
                     extraction: "NoPrefix|UseComma",
                     options: ["hue", "grey", "Greys", "Set1", "Set2", "Dark2", "npg", "aaas", "nejm", "lancet", "jama", "jco"],
                     default: "hue",
-                    style: "ml-4"
+                    style: "ms-4"
                 })
             },
              
-            label4: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('label4'), h: 5, style:"mt-3 ml-4" }) },
+            label4: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('label4'), h: 5, style:"mt-3 ms-4" }) },
             cichkbox: {
                 el: new checkbox(config, {
                     label: CompetingRisksCompareGroups.t('cichkbox'),
                     no: "cichkbox",
                     extraction: "Boolean",
-                    style: "ml-5"
+                    style: "ms-5"
                 })
             },        
             labelblank : { el: new labelVar(config, {label: CompetingRisksCompareGroups.t('labelblank'), h: 1,}) }, 
@@ -641,7 +641,7 @@ singleeventplot
                     extraction: "NoPrefix|UseComma",
                     options: ["ribbon", "step"],
                     default: "ribbon",
-                    style: "ml-5",
+                    style: "ms-5",
                     newline: true
                 })
             },
@@ -654,17 +654,17 @@ singleeventplot
                     step: 0.1,
                     value: 0.5,
                     extraction: "NoPrefix|UseComma",
-                    style: "ml-5"
+                    style: "ms-5"
                 })
             },
 			
-            censorlabel: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('censorlabel'), style:"mt-3 ml-3", h: 5 }) },
+            censorlabel: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('censorlabel'), style:"mt-3 ms-3", h: 5 }) },
             censorchkbox: {
                 el: new checkbox(config, {
                     label: CompetingRisksCompareGroups.t('censorchkbox'),
                     no: "censorchkbox",
                     extraction: "Boolean",
-                    style:"ml-5"
+                    style:"ms-5"
                 })
             },   
             censorsize: {
@@ -676,7 +676,7 @@ singleeventplot
                     step: 0.5,
                     value: 4.5,
                     extraction: "NoPrefix|UseComma",
-                    style:"mt-2 ml-5"
+                    style:"mt-2 ms-5"
                 })
             }, 			
 
@@ -686,7 +686,7 @@ singleeventplot
                     label: CompetingRisksCompareGroups.t('pvaluechkbox'),
                     no: "pvaluechkbox",
                     extraction: "Boolean",
-                    style:"ml-3"
+                    style:"ms-3"
                 })
             }, 			
 			pvaluelocationx: {
@@ -724,7 +724,7 @@ singleeventplot
                 step: 0.5,
                 value: 5,
                 extraction: "NoPrefix|UseComma",
-                style: "ml-3"
+                style: "ms-3"
                 })
             },
 			pvalueaccuracy: {
@@ -767,7 +767,7 @@ singleeventplot
                 })
             },  
             
-            label6: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('label6'), style: "mt-3 ml-3", h: 6 }) },
+            label6: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('label6'), style: "mt-3 ms-3", h: 6 }) },
             defbutton: {
                 el: new radioButton(config, {
                     label: CompetingRisksCompareGroups.t('defbutton'),
@@ -776,7 +776,7 @@ singleeventplot
                     syntax: "waiver()",
                     state: "checked",
                     extraction: "ValueAsIs",
-                    style:"ml-3"
+                    style:"ms-3"
                 })
             },
             pctbutton: {
@@ -787,10 +787,10 @@ singleeventplot
                     syntax: "percent",
                     state: "",
                     extraction: "ValueAsIs",
-                    style:"ml-3"
+                    style:"ms-3"
                 })
             },   
-            label7: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('label7'), style: "mt-3 ml-3", h: 6 }) },
+            label7: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('label7'), style: "mt-3 ms-3", h: 6 }) },
 
             incaxismin: {
                 el: new inputSpinner(config, {
@@ -843,7 +843,7 @@ singleeventplot
                     type: "character",
                 })
             }, 
-            label9: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('label9'), style: "mt-3 ml-4", h: 6 }) },
+            label9: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('label9'), style: "mt-3 ms-4", h: 6 }) },
             timeaxismin: {
                 el: new input(config, {
                     no: 'timeaxismin',
@@ -907,7 +907,7 @@ singleeventplot
 				extraction: "NoPrefix|UseComma"
 				})
 			}, 			
-            label10: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('label10'), style: "mt-3 ml-4", h: 6 }) },         
+            label10: { el: new labelVar(config, { label: CompetingRisksCompareGroups.t('label10'), style: "mt-3 ms-4", h: 6 }) },         
 
         }
         var styleoptions = {

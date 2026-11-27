@@ -157,7 +157,7 @@ BSkyFormat(set_sizes, singleTableOutputHeader="Matched Data Set Size Frequencies
 					no: 'calipers',
 					label: RiskSetMatching.t('caliperslabel'),
 					extraction: "TextAsIs",
-					style: "ml-5 mb-3",
+					style: "ms-5 mb-3",
 					allow_spaces: true,
 					required: true,
 					width: "w-100"

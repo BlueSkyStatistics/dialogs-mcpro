@@ -338,7 +338,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     label: geePro.t('seqtesttypelabel'),
                     multiple: false,
 					width: "w-25",
-					style: "ml-5",
+					style: "ms-5",
                     extraction: "NoPrefix|UseComma",
                     options: ["wald", "score"],
                     default: "wald",
@@ -362,7 +362,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
 				el: new checkbox(config, {
 					label: geePro.t('pearsonreslabel'),
 					no: "pearsonres",
-					style: "ml-3",
+					style: "ms-3",
 					extraction: "Boolean"
 				})
 			},
@@ -371,7 +371,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
 					label: geePro.t('deviancereslabel'),
 					no: "devianceres",
 					newline: true,
-					style: "ml-3",
+					style: "ms-3",
 					extraction: "Boolean"
 				})
 			},
@@ -380,7 +380,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
 					label: geePro.t('mahalreslabel'),
 					no: "mahalres",
 					newline: true,
-					style: "ml-3",
+					style: "ms-3",
 					extraction: "Boolean"
 				})
 			},
@@ -396,7 +396,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
 				el: new checkbox(config, {
 					label: geePro.t('clusterlevellabel'),
 					no: "dfbetacluster",
-					style: "ml-3 mt-2",
+					style: "ms-3 mt-2",
 					extraction: "Boolean"
 				})
 			},
@@ -406,7 +406,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     label: geePro.t('methodlabel'),
                     multiple: false,
 					width: "w-25",
-					style: "ml-4",
+					style: "ms-4",
                     extraction: "NoPrefix|UseComma",
                     options: ["Preisser-Qaqish", "full"],
                     default: "Preisser-Qaqish",
@@ -421,7 +421,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     type: "character",
 					allowspacesNew: false,
 					width: "w-50",
-					style: "ml-4",
+					style: "ms-4",
                     extraction: "TextAsIs",
                 })
             },
@@ -431,7 +431,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
 				el: new checkbox(config, {
 					label: geePro.t('obslevellabel'),
 					no: "dfbetaobs",
-					style: "ml-3 mt-4",
+					style: "ms-3 mt-4",
 					extraction: "Boolean"
 				})
 			},
@@ -443,7 +443,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     type: "character",
 					allowspacesNew: false,
 					width: "w-50",
-					style: "ml-4",
+					style: "ms-4",
                     extraction: "TextAsIs",
                 })
             },	
@@ -460,7 +460,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
 				el: new checkbox(config, {
 					label: geePro.t('clusterlevellabel'),
 					no: "cookscluster",
-					style: "ml-3 mt-2",
+					style: "ms-3 mt-2",
 					extraction: "Boolean"
 				})
 			},
@@ -470,7 +470,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     label: geePro.t('methodlabel'),
                     multiple: false,
 					width: "w-25",
-					style: "ml-4",
+					style: "ms-4",
                     extraction: "NoPrefix|UseComma",
                     options: ["Preisser-Qaqish", "full"],
                     default: "Preisser-Qaqish",
@@ -483,7 +483,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     label: geePro.t('coeflabel'),
                     multiple: false,
 					width: "w-25",
-					style: "ml-4",
+					style: "ms-4",
                     extraction: "NoPrefix|UseComma",
                     options: ["All coefficients", "Specific coefficients"],
                     default: "All coefficients",
@@ -498,7 +498,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     type: "character",
 					allowspacesNew: false,
 					width: "w-50",
-					style: "ml-5",
+					style: "ms-5",
                     extraction: "TextAsIs",
                 })
             },
@@ -508,7 +508,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
 				el: new checkbox(config, {
 					label: geePro.t('obslevellabel'),
 					no: "cooksobs",
-					style: "ml-3 mt-4",
+					style: "ms-3 mt-4",
 					extraction: "Boolean"
 				})
 			},
@@ -518,7 +518,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     label: geePro.t('coeflabel'),
                     multiple: false,
 					width: "w-25",
-					style: "ml-4",
+					style: "ms-4",
                     extraction: "NoPrefix|UseComma",
                     options: ["All coefficients", "Specific coefficients"],
                     default: "All coefficients",
@@ -533,7 +533,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     type: "character",
 					allowspacesNew: false,
 					width: "w-50",
-					style: "ml-5",
+					style: "ms-5",
                     extraction: "TextAsIs",
                 })
             },
@@ -549,7 +549,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
 				el: new checkbox(config, {
 					label: geePro.t('clusterlevellabel'),
 					no: "leveragecluster",
-					style: "ml-3",
+					style: "ms-3",
 					extraction: "Boolean"
 				})
 			},
@@ -558,7 +558,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
 					label: geePro.t('obslevellabel'),
 					no: "leverageobs",
 					newline: true,
-					style: "ml-3",
+					style: "ms-3",
 					extraction: "Boolean"
 				})
 			},
@@ -576,7 +576,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     label: geePro.t('localinftypelabel'),
                     multiple: false,
 					width: "w-25",
-					style: "ml-4 mt-2",
+					style: "ms-4 mt-2",
                     extraction: "NoPrefix|UseComma",
                     options: ["total", "local"],
                     default: "total",
@@ -588,7 +588,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
 				el: new checkbox(config, {
 					label: geePro.t('perturbclusterlabel'),
 					no: "localinfcluster",
-					style: "ml-3 mt-4",
+					style: "ms-3 mt-4",
 					extraction: "Boolean"
 				})
 			},
@@ -598,7 +598,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     label: geePro.t('coeflabel'),
                     multiple: false,
 					width: "w-25",
-					style: "ml-4",
+					style: "ms-4",
                     extraction: "NoPrefix|UseComma",
                     options: ["All coefficients", "Specific coefficients"],
                     default: "All coefficients",
@@ -613,7 +613,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     type: "character",
 					allowspacesNew: false,
 					width: "w-50",
-					style: "ml-5",
+					style: "ms-5",
                     extraction: "TextAsIs",
                 })
             },			
@@ -622,7 +622,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
 				el: new checkbox(config, {
 					label: geePro.t('perturbobslabel'),
 					no: "localinfobs",
-					style: "ml-3 mt-4",
+					style: "ms-3 mt-4",
 					extraction: "Boolean"
 				})
 			},
@@ -632,7 +632,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     label: geePro.t('coeflabel'),
                     multiple: false,
 					width: "w-25",
-					style: "ml-4",
+					style: "ms-4",
                     extraction: "NoPrefix|UseComma",
                     options: ["All coefficients", "Specific coefficients"],
                     default: "All coefficients",
@@ -647,7 +647,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     type: "character",
 					allowspacesNew: false,
 					width: "w-50",
-					style: "ml-5",
+					style: "ms-5",
                     extraction: "TextAsIs",
                 })
             },
@@ -656,7 +656,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
 				el: new checkbox(config, {
 					label: geePro.t('perturbresplabel'),
 					no: "localinfresp",
-					style: "ml-3 mt-4",
+					style: "ms-3 mt-4",
 					extraction: "Boolean"
 				})
 			},
@@ -666,7 +666,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     label: geePro.t('coeflabel'),
                     multiple: false,
 					width: "w-25",
-					style: "ml-4",
+					style: "ms-4",
                     extraction: "NoPrefix|UseComma",
                     options: ["All coefficients", "Specific coefficients"],
                     default: "All coefficients",
@@ -681,7 +681,7 @@ localinf_plot <- localInfluence({{selected.modelname | safe}}, type="{{selected.
                     type: "character",
 					allowspacesNew: false,
 					width: "w-50",
-					style: "ml-5",
+					style: "ms-5",
                     extraction: "TextAsIs",
                 })
             }			

@@ -103,7 +103,7 @@ BSkyLoadRefresh("{{selected.dateerrordataname | safe}}",load.dataframe={{selecte
 				el: new radioButton(config, {
 				label: DateOrderCheck.t('ltlabel'),
 				no: "compgrp",
-				style: "ml-3",
+				style: "ms-3",
 				increment: "lt",
 				value: "<",
 				state: "checked",
@@ -114,7 +114,7 @@ BSkyLoadRefresh("{{selected.dateerrordataname | safe}}",load.dataframe={{selecte
 				el: new radioButton(config, {
 				label: DateOrderCheck.t('ltelabel'),
 				no: "compgrp",
-				style: "ml-3 mb-3",
+				style: "ms-3 mb-3",
 				increment: "lte",
 				value: "<=",
 				state: "",

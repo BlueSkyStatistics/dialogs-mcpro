@@ -105,7 +105,7 @@ ggcoxdiagnostics({{selected.modelname | safe}})
 				el: new inputSpinner(config, {
 				no: 'eventcode',
 				label: CoxFineGray.t('eventcodelabel'),
-				style: "ml-5 mt-3 mb-3",
+				style: "ms-5 mt-3 mb-3",
 				min: 1,
 				max: 1000000,
 				step: 1,
@@ -164,7 +164,7 @@ ggcoxdiagnostics({{selected.modelname | safe}})
 				allow_spaces: true,
 				type: "numeric",
 				label: CoxFineGray.t('martminlabel'),
-				style: "ml-4",
+				style: "ms-4",
 				width: "w-25",
 				placeholder: "-1",
 				value: "-1",
