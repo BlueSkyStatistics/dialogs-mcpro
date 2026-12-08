@@ -203,7 +203,7 @@ suppressWarnings(rm("ROC_output", "ROC_summary", "AUC_mat", "AUC_se_mat", "AUC_t
                     label: rocTdPro.t('outputdatasetlabel'),
                     value: "sens_spec_data",
 					enforceRobjectRules:true,
-					style: "ml-5 mb-5",
+					style: "ms-5 mb-5",
                     extraction: "TextAsIs",
                     required: false,
                     type: "character"
@@ -278,7 +278,7 @@ suppressWarnings(rm("ROC_output", "ROC_summary", "AUC_mat", "AUC_se_mat", "AUC_t
                     type: "numeric",
 					allow_spaces: true,
                     extraction: "TextAsIs",
-					style: "ml-5",
+					style: "ms-5",
 					width: "w-25",
                     value: ".75",
                 })
@@ -291,7 +291,7 @@ suppressWarnings(rm("ROC_output", "ROC_summary", "AUC_mat", "AUC_se_mat", "AUC_t
                     type: "numeric",
 					allow_spaces: true,
                     extraction: "TextAsIs",
-					style: "ml-5",
+					style: "ms-5",
 					width: "w-25",
                     value: ".1",
                 })
@@ -304,7 +304,7 @@ suppressWarnings(rm("ROC_output", "ROC_summary", "AUC_mat", "AUC_se_mat", "AUC_t
 					max: 10,
 					step: 1,
 					value: 2,
-					style: "ml-4",
+					style: "ms-4",
 					extraction: "NoPrefix|UseComma"
 				})
 			},
@@ -316,7 +316,7 @@ suppressWarnings(rm("ROC_output", "ROC_summary", "AUC_mat", "AUC_se_mat", "AUC_t
 					max: 10,
 					step: .5,
 					value: 4,
-					style: "ml-4",
+					style: "ms-4",
 					extraction: "NoPrefix|UseComma"
 				})
 			}				

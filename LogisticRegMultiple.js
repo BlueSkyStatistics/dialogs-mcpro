@@ -168,7 +168,7 @@ BSkyFormat(data.frame(Set1=c({{selected.set1stringfinal | safe}}),
 				  max: 1000,
 				  step: 1,
 				  value: 4,
-				  style: "ml-3",
+				  style: "ms-3",
 				  extraction: "NoPrefix|UseComma"
 				})
 			},
@@ -180,7 +180,7 @@ BSkyFormat(data.frame(Set1=c({{selected.set1stringfinal | safe}}),
 				  max: 1000,
 				  step: 1,
 				  value: 4,
-				  style: "ml-3",
+				  style: "ms-3",
 				  extraction: "NoPrefix|UseComma"
 				})
 			},
@@ -192,7 +192,7 @@ BSkyFormat(data.frame(Set1=c({{selected.set1stringfinal | safe}}),
 				  max: 1000,
 				  step: 1,
 				  value: 4,
-				  style: "ml-3 mb-4",
+				  style: "ms-3 mb-4",
 				  extraction: "NoPrefix|UseComma"
 				})
 			},			

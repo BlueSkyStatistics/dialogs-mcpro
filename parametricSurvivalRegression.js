@@ -534,7 +534,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     label: parametricSurvivalRegression.t('rmstSEChk'), 
 					no: "rmstSEChk",
                     bs_type: "valuebox",
-                    style: "ml-3",
+                    style: "ms-3",
                     extraction: "BooleanValue",
                     true_value: "TRUE",
                     false_value: "FALSE",
@@ -550,7 +550,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     required: true,
                     type: "numeric",
 					filter: "numeric",
-					style: "ml-5",
+					style: "ms-5",
                     extraction: "TextAsIs",
 					allow_spaces:true,
                     value: "100",
@@ -561,7 +561,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     label: parametricSurvivalRegression.t('HazardRatioChk'), 
 					no: "HazardRatioChk",
                     bs_type: "valuebox",
-                    //style: "ml-3",
+                    //style: "ms-3",
                     extraction: "BooleanValue",
                     true_value: "TRUE",
                     false_value: "FALSE",
@@ -684,7 +684,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                 el: new input(config, {
                     no: 'spectimes',
                     label: parametricSurvivalRegression.t('spectimes'),
-					//style: "ml-5",
+					//style: "ms-5",
                     extraction: "TextAsIs",
                     allow_spaces:true,
                     type:"character"
@@ -694,7 +694,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                 el: new input(config, {
                     no: 'specprobs',
                     label: parametricSurvivalRegression.t('specprobs'),
-					//style: "ml-5",
+					//style: "ms-5",
                     extraction: "TextAsIs",
                     allow_spaces:true,
                     type:"character"
@@ -704,7 +704,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                 el: new input(config, {
                     no: 'coVarValues',
                     label: parametricSurvivalRegression.t('coVarValues'),
-					//style: "ml-5",
+					//style: "ms-5",
                     extraction: "TextAsIs",
                     allow_spaces:true,
                     type:"character"
@@ -918,7 +918,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     label: parametricSurvivalRegression.t('natriskchkbox'),
                     no: "natriskchkbox",
                     extraction: "Boolean",
-                    style: "ml-3"
+                    style: "ms-3"
                 })
             },
             risktableprop: {
@@ -930,7 +930,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     step: 0.05,
                     value: 0.25,
                     extraction: "NoPrefix|UseComma",
-                    style: "ml-3 mt-3"
+                    style: "ms-3 mt-3"
                 })
             },   
             risktablepos: {
@@ -941,14 +941,14 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     extraction: "NoPrefix|UseComma",
                     options: ["out", "in"],
                     default: "out",
-                    style:"ml-3"
+                    style:"ms-3"
                 })
             },                      
 			risktablevaluesize: {
 				el: new inputSpinner(config,{
 				no: 'risktablevaluesize',
 				label: parametricSurvivalRegression.t('risktablevaluesize'),
-				style: "mt-3 ml-1",
+				style: "mt-3 ms-1",
 				min: 1,
 				max: 15,
 				step: 0.5,
@@ -960,7 +960,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
 				el: new inputSpinner(config,{
 				no: 'risktabletitlesize',
 				label: parametricSurvivalRegression.t('risktabletitlesize'),
-				style: "ml-1",
+				style: "ms-1",
 				min: 5,
 				max: 50,
 				step: 1,
@@ -972,7 +972,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
 				el: new inputSpinner(config,{
 				no: 'risktableaxislabelsize',
 				label: parametricSurvivalRegression.t('risktableaxislabelsize'),
-				style: "ml-1",
+				style: "ms-1",
 				min: 5,
 				max: 50,
 				step: 1,
@@ -984,7 +984,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
 				el: new inputSpinner(config,{
 				no: 'risktableticklabelsize',
 				label: parametricSurvivalRegression.t('risktableticklabelsize'),
-				style: "ml-1 mb-3",
+				style: "ms-1 mb-3",
 				min: 5,
 				max: 50,
 				step: 1,
@@ -998,7 +998,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     no: "risktableclean",
                     extraction: "Boolean",
                     newline: true,
-                    style:"ml-3 mb-3"
+                    style:"ms-3 mb-3"
                 })
             }, 			
             label3: { el: new labelVar(config, { label: parametricSurvivalRegression.t('label3'), h: 5 }) },
@@ -1011,7 +1011,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     step: 0.5,
                     value: 1,
                     extraction: "NoPrefix|UseComma",
-                    style:"ml-3"
+                    style:"ms-3"
                 })
             },             
             linecolor: {
@@ -1022,17 +1022,17 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     extraction: "NoPrefix|UseComma",
                     options: ["black", "blue", "red", "green", "purple", "cyan", "magenta"],
                     default: "black",
-                    style:"ml-3"
+                    style:"ms-3"
                 })
             },   
-            label4: { el: new labelVar(config, { label: parametricSurvivalRegression.t('label4'), style:"ml-3 mt-3", h: 5 }) },
+            label4: { el: new labelVar(config, { label: parametricSurvivalRegression.t('label4'), style:"ms-3 mt-3", h: 5 }) },
             cichkbox: {
                 el: new checkbox(config, {
                     label: parametricSurvivalRegression.t('cichkbox'),
                     no: "cichkbox",
                     extraction: "Boolean",
                     newline: true,
-                    style:"ml-5"
+                    style:"ms-5"
                 })
             },            
             cistyle: {
@@ -1043,7 +1043,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     extraction: "NoPrefix|UseComma",
                     options: ["ribbon", "step"],
                     default: "ribbon",
-                    style:"ml-5"
+                    style:"ms-5"
                 })
             },
             citransparency: {
@@ -1055,16 +1055,16 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     step: 0.1,
                     value: 0.5,
                     extraction: "NoPrefix|UseComma",
-                    style:"ml-5"
+                    style:"ms-5"
                 })
             },   
-            label5: { el: new labelVar(config, { label: parametricSurvivalRegression.t('label5'), style:"ml-3", h: 5 }) },
+            label5: { el: new labelVar(config, { label: parametricSurvivalRegression.t('label5'), style:"ms-3", h: 5 }) },
             censorchkbox: {
                 el: new checkbox(config, {
                     label: parametricSurvivalRegression.t('censorchkbox'),
                     no: "censorchkbox",
                     extraction: "Boolean",
-                    style:"ml-5"
+                    style:"ms-5"
                 })
             },   
             censorsize: {
@@ -1076,7 +1076,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     step: 0.05,
                     value: 4.5,
                     extraction: "NoPrefix|UseComma",
-                    style:"ml-5"
+                    style:"ms-5"
                 })
             }, 
             medsurvivalline: {
@@ -1087,7 +1087,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     extraction: "NoPrefix|UseComma",
                     options: ["none", "hv", "h", "v"],
                     default: "none",
-                    style:"ml-3"
+                    style:"ms-3"
                 })
             }, 
             
@@ -1116,7 +1116,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
 				extraction: "NoPrefix|UseComma"
 				})
 			},            
-            label7: { el: new labelVar(config, { label: parametricSurvivalRegression.t('label7'), style: "mt-3 ml-4", h: 6 }) },
+            label7: { el: new labelVar(config, { label: parametricSurvivalRegression.t('label7'), style: "mt-3 ms-4", h: 6 }) },
             defbutton: {
                 el: new radioButton(config, {
                     label: parametricSurvivalRegression.t('defbutton'),
@@ -1125,7 +1125,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     syntax: "default",
                     state: "checked",
                     extraction: "ValueAsIs",
-                    style:"ml-4"
+                    style:"ms-4"
                 })
             },
             pctbutton: {
@@ -1136,7 +1136,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     syntax: "percent",
                     state: "",
                     extraction: "ValueAsIs",
-                    style:"ml-4"
+                    style:"ms-4"
                 })
             },   
             survaxislimits: {
@@ -1144,7 +1144,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     no: 'survaxislimits',
                     label: parametricSurvivalRegression.t('survaxislimits'),
                     placeholder: "c(0,1)",
-                    style:"ml-4 mt-3",
+                    style:"ms-4 mt-3",
 					width: "w-25",
                     extraction: "TextAsIs",
                     value: "c(0,1)",
@@ -1161,7 +1161,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     step: 0.01,
                     value: 0.1,
                     extraction: "NoPrefix|UseComma",
-                    style:"ml-4 mt-3"
+                    style:"ms-4 mt-3"
                 })
             }, 
             label8: { el: new labelVar(config, { label: parametricSurvivalRegression.t('label8'), h: 5 }) },
@@ -1170,7 +1170,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     no: 'timeaxislabel',
                     label: parametricSurvivalRegression.t('timeaxislabel'),
                     placeholder: "Time",
-                    style:"ml-4 mt-3",
+                    style:"ms-4 mt-3",
                     extraction: "TextAsIs",
                     value: "Time",
                     allow_spaces:true,
@@ -1183,7 +1183,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     label: parametricSurvivalRegression.t('timeaxislimits'),
                     placeholder: "NULL",
 					required: true,
-                    style:"ml-4 mt-3",
+                    style:"ms-4 mt-3",
 					width: "w-25",
                     extraction: "TextAsIs",
                     value: "NULL",
@@ -1197,7 +1197,7 @@ colnames(bsky_covar_mean_df) = bsky_covar_names
                     label: parametricSurvivalRegression.t('timetickinc'),
                     placeholder: "NULL",
 					required: true,
-                    style:"ml-4 mt-3",
+                    style:"ms-4 mt-3",
 					width: "w-25",
                     extraction: "TextAsIs",
                     value: "NULL",

@@ -219,7 +219,7 @@ ggplot(FP_TP_data, aes(x=FP_2, y=TP, color=marker)) +
 					max: 1000,
 					step: 1,
 					value: 1,
-					style: "ml-5 mb-3",
+					style: "ms-5 mb-3",
 					extraction: "NoPrefix|UseComma"
 				})
 			},			
@@ -268,7 +268,7 @@ ggplot(FP_TP_data, aes(x=FP_2, y=TP, color=marker)) +
                 el: new comboBox(config, {
                     no: 'multcompmethod',
                     label: rocTdCompriskComparePro.t('multcompmethod'),
-					style: "ml-3",
+					style: "ms-3",
                     multiple: false,
                     extraction: "NoPrefix|UseComma",
                     options: ["holm","hochberg","hommel","bonferroni","fdr","BY"],
@@ -326,7 +326,7 @@ ggplot(FP_TP_data, aes(x=FP_2, y=TP, color=marker)) +
 					max: 10,
 					step: 0.25,
 					value: 1,
-					style: "ml-1 mb-2",
+					style: "ms-1 mb-2",
 					extraction: "NoPrefix|UseComma"
 				})
 			},
@@ -335,7 +335,7 @@ ggplot(FP_TP_data, aes(x=FP_2, y=TP, color=marker)) +
 					label: rocTdCompriskComparePro.t('reflinelabel'),
 					no: "reflinechkbox",
 					state: "checked",
-					style: "mt-2 ml-3 mb-3",
+					style: "mt-2 ms-3 mb-3",
 					extraction: "Boolean"
 				})
 
@@ -344,7 +344,7 @@ ggplot(FP_TP_data, aes(x=FP_2, y=TP, color=marker)) +
                 el: new comboBox(config, {
                     no: 'colorpalette',
                     label: rocTdCompriskComparePro.t('colorpalette'),
-					style: "ml-3",
+					style: "ms-3",
                     multiple: false,
                     extraction: "NoPrefix|UseComma",
                     options: ["hue", "grey", "Greys", "Set1", "Set2", "Dark2", "npg", "aaas", "nejm", "lancet", "jama", "jco"],
@@ -356,7 +356,7 @@ ggplot(FP_TP_data, aes(x=FP_2, y=TP, color=marker)) +
 				el: new inputSpinner(config,{
 				no: 'axislabelsize',
 				label: rocTdCompriskComparePro.t('axislabelsize'),
-				style: "ml-1",
+				style: "ms-1",
 				min: 5,
 				max: 50,
 				step: 1,
@@ -368,7 +368,7 @@ ggplot(FP_TP_data, aes(x=FP_2, y=TP, color=marker)) +
 				el: new inputSpinner(config,{
 				no: 'ticklabelsize',
 				label: rocTdCompriskComparePro.t('ticklabelsize'),
-				style: "ml-1",
+				style: "ms-1",
 				min: 5,
 				max: 50,
 				step: 1,
@@ -385,7 +385,7 @@ ggplot(FP_TP_data, aes(x=FP_2, y=TP, color=marker)) +
                     extraction: "NoPrefix|UseComma",
                     options: ["top", "bottom", "left", "right"],
                     default: "top",
-                    style: "ml-3"
+                    style: "ms-3"
                 })
             },
             legendtitle: {
@@ -418,7 +418,7 @@ ggplot(FP_TP_data, aes(x=FP_2, y=TP, color=marker)) +
 				el: new inputSpinner(config,{
 				no: 'legendfontsize',
 				label: rocTdCompriskComparePro.t('legendfontsize'),
-				style: "ml-1",
+				style: "ms-1",
 				min: 5,
 				max: 50,
 				step: 1,

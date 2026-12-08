@@ -79,7 +79,7 @@ BSkyFormat(set_sizes, singleTableOutputHeader="Matched Data Subclass Size Freque
 			notelabel: {
 				el: new labelVar(config, {
 					label: SubjectMatching.t('notelabel'), 
-					style: "mt-3 ml-5 mb-3", 
+					style: "mt-3 ms-5 mb-3", 
 					h:5
 				})
 			},
@@ -106,7 +106,7 @@ BSkyFormat(set_sizes, singleTableOutputHeader="Matched Data Subclass Size Freque
 					no: 'calipers',
 					label: SubjectMatching.t('caliperslabel'),
 					extraction: "TextAsIs",
-					style: "ml-5 mb-3",
+					style: "ms-5 mb-3",
 					allow_spaces: true,
 					width: "w-100"
 				})

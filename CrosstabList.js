@@ -107,7 +107,7 @@ BSkyFormat(toplisttab$object[[1]], singleTableOutputHeader="{{selected.topnum | 
 				el: new inputSpinner(config, {
 				no: 'topnum',
 				label: CrosstabList.t('topnumlabel'),
-				style: "mt-3 ml-3",
+				style: "mt-3 ms-3",
 				min: 1,
 				max: 1000000,
 				step: 1,

@@ -160,7 +160,7 @@ detach("package:GGally")
 				el: new input(config, {
 				no: 'plottitle',
 				label: cccmult.t('plottitle'),
-				style: "ml-3",
+				style: "ms-3",
 				allow_spaces: true,
 				placeholder: "Rater pairs with perfect agreement line",
 				extraction: "TextAsIs",
@@ -173,7 +173,7 @@ detach("package:GGally")
 				el: new input(config, {
 				no: 'varlabels',
 				label: cccmult.t('varlabels'),
-				style: "ml-3",
+				style: "ms-3",
 				allow_spaces: true,
 				extraction: "TextAsIs",
 				type: "character",
@@ -185,7 +185,7 @@ detach("package:GGally")
                 el: new comboBox(config, {
                     no: 'plottheme',
                     label: cccmult.t('plottheme'),
-					style: "ml-3",
+					style: "ms-3",
                     multiple: false,
                     extraction: "NoPrefix|UseComma",
                     options: ["theme_base()", "theme_bw()", "theme_calc()",

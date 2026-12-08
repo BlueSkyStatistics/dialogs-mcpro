@@ -118,7 +118,7 @@ ggforest({{selected.modelname | safe}},data={{selected.startstopname | safe}})
                 el: new input(config, {
                     no: 'tdprefix',
                     label: CoxTimeDependent.t('tdprefixlabel'),
-					style: "ml-5 mb-3",
+					style: "ms-5 mb-3",
 					width: "w-50",
                     placeholder: "tdbin_",
                     required: true,
@@ -219,7 +219,7 @@ ggforest({{selected.modelname | safe}},data={{selected.startstopname | safe}})
                 el: new input(config, {
                     no: 'startstopname',
                     label: CoxTimeDependent.t('startstopnamelabel'),
-					style: "ml-4",
+					style: "ms-4",
 					width: "w-50",
                     placeholder: "sdata",
                     type: "character",
